@@ -273,7 +273,7 @@ function Hero() {
             <div className="portrait-topline"><span /><span /><span /><p>creative / curious / coding</p></div>
             <img
               className="portrait-image"
-              src="/images/home-full-screen.jpeg"
+              src={`${import.meta.env.BASE_URL}images/home-full-screen.jpeg`}
               width="960"
               height="960"
               alt="Illustrated woman working at a laptop"
