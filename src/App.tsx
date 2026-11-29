@@ -273,10 +273,10 @@ function Hero() {
             <div className="portrait-topline"><span /><span /><span /><p>creative / curious / coding</p></div>
             <img
               className="portrait-image"
-              src="/images/yoga-priya-illustration.png"
-              width="579"
-              height="601"
-              alt="Illustration of a student developer with glasses and a laptop"
+              src="/images/home-full-screen.jpeg"
+              width="960"
+              height="960"
+              alt="Illustrated woman working at a laptop"
               fetchPriority="high"
             />
             <div className="portrait-caption"><span className="caption-star"><Sparkles size={15} /></span><span>Dream it.<br /><strong>Build it.</strong></span></div>
